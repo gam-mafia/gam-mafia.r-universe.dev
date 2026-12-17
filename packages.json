@@ -2,5 +2,9 @@
     {
         "package": "MRFtools",
         "url": "https://github.com/gam-mafia/MRFtools"
+    },
+    {
+        "package": "inlaws",
+        "url": "https://github.com/gam-mafia/inlaws"
     }
 ]
